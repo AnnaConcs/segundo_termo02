@@ -9,7 +9,7 @@ const maquinasIndustriais = [
 ]
 const dadosParaGravar = JSON.stringify(maquinasIndustriais, null, 2);
 
-const nomeDoArquivo = "maquinas,json";
+const nomeDoArquivo = "maquinas.json";
 fs.writeFileSync(nomeDoArquivo, dadosParaGravar);
 
 console.log(`\nGravacao concluida com sucesso.`);
